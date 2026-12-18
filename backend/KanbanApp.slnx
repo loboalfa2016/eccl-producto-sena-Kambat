@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KanbanApp.Domain/KanbanApp.Domain.csproj" />
+    <Project Path="src/KanbanApp.Application/KanbanApp.Application.csproj" />
+    <Project Path="src/KanbanApp.Infrastructure/KanbanApp.Infrastructure.csproj" />
+    <Project Path="src/KanbanApp.API/KanbanApp.API.csproj" />
+  </Folder>
+</Solution>
